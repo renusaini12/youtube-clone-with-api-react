@@ -1,0 +1,410 @@
+.play-video {
+    flex-basis: 69%;
+    padding: 20px;
+    width: 100%;
+}
+
+.play-video iframe {
+    width: 100%;
+    height: 37vw;
+    border-radius: 10px;
+    min-height: 300px;
+}
+
+.play-video h3 {
+    font-size: 22px;
+    margin-top: 10px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.play-video-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #5a5a5a;
+    font-size: 14px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.play-video-info img {
+    width: 20px;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+.play-video-info span {
+    display: inline-flex;
+    align-items: center;
+    margin-left: 15px;
+}
+
+.play-video hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 15px 0;
+}
+
+/* Publisher Section */
+.publisher {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.publisher img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+}
+
+.publisher div {
+    flex: 1;
+    line-height: 18px;
+    min-width: 200px;
+}
+
+.publisher p {
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+.publisher span {
+    font-size: 13px;
+    color: #606060;
+}
+
+.publisher button {
+    background: #ff0000;
+    color: #fff;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    white-space: nowrap;
+}
+
+.publisher button:hover {
+    background: #e30000;
+}
+
+/* Video Description */
+.vid-description {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #3b3b3b;
+    line-height: 1.6;
+}
+
+.vid-description p {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.vid-description hr {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 15px 0;
+}
+
+/* Comments Section */
+.comment {
+    display: flex;
+    align-items: flex-start;
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.comment:hover {
+    background-color: #f9f9f9;
+}
+
+.comment img {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.comment h3 {
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.comment h3 span {
+    color: #606060;
+    font-weight: 400;
+    font-size: 12px;
+    margin-left: 8px;
+}
+
+.comment p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+    margin: 5px 0;
+    word-wrap: break-word;
+}
+
+.comment-section {
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+}
+
+.comment-section img {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    cursor: pointer;
+    opacity: 0.7;
+    transition: opacity 0.2s ease;
+}
+
+.comment-section img:hover {
+    opacity: 1;
+}
+
+.comment-section span {
+    margin-right: 10px;
+    font-size: 13px;
+    color: #606060;
+}
+
+/* No Comments Message */
+.vid-description>p {
+    text-align: center;
+    color: #606060;
+    font-style: italic;
+    padding: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .play-video {
+        flex-basis: 100%;
+    }
+
+    .play-video iframe {
+        height: 45vw;
+    }
+}
+
+@media (max-width: 1024px) {
+    .play-video {
+        padding: 15px;
+    }
+
+    .play-video iframe {
+        height: 50vw;
+        min-height: 280px;
+    }
+
+    .play-video h3 {
+        font-size: 20px;
+    }
+
+    .publisher {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    .publisher button {
+        padding: 8px 25px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .play-video {
+        padding: 10px;
+    }
+
+    .play-video iframe {
+        height: 55vw;
+        min-height: 250px;
+        border-radius: 8px;
+    }
+
+    .play-video h3 {
+        font-size: 18px;
+        margin-top: 8px;
+    }
+
+    .play-video-info {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .play-video-info span {
+        margin-left: 0;
+        margin-right: 15px;
+    }
+
+    .publisher {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .publisher div {
+        min-width: auto;
+        width: 100%;
+    }
+
+    .publisher p {
+        font-size: 16px;
+    }
+
+    .publisher span {
+        font-size: 12px;
+    }
+
+    .publisher button {
+        width: 100%;
+        padding: 12px;
+        border-radius: 6px;
+    }
+
+    .vid-description {
+        font-size: 13px;
+        margin-top: 15px;
+    }
+
+    .comment {
+        margin: 15px 0;
+        padding: 12px;
+    }
+
+    .comment h3 {
+        font-size: 13px;
+    }
+
+    .comment p {
+        font-size: 13px;
+    }
+
+    .comment img {
+        width: 32px;
+        height: 32px;
+        margin-right: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .play-video iframe {
+        height: 60vw;
+        min-height: 220px;
+    }
+
+    .play-video h3 {
+        font-size: 16px;
+    }
+
+    .play-video-info {
+        font-size: 13px;
+    }
+
+    .play-video-info img {
+        width: 18px;
+        margin-right: 6px;
+    }
+
+    .publisher img {
+        width: 35px;
+        height: 35px;
+        margin-right: 12px;
+    }
+
+    .comment {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+    }
+
+    .comment img {
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .comment-section img {
+        width: 16px;
+        height: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .play-video {
+        padding: 8px;
+    }
+
+    .play-video iframe {
+        height: 65vw;
+        min-height: 200px;
+        border-radius: 6px;
+    }
+
+    .play-video h3 {
+        font-size: 15px;
+    }
+
+    .play-video-info span {
+        margin-right: 10px;
+        font-size: 12px;
+    }
+
+    .vid-description {
+        font-size: 12px;
+    }
+
+    .comment {
+        margin: 12px 0;
+        padding: 8px;
+    }
+
+    .comment h3 {
+        font-size: 12px;
+    }
+
+    .comment p {
+        font-size: 12px;
+    }
+}
+
+/* Very small devices */
+@media (max-width: 360px) {
+    .play-video iframe {
+        height: 70vw;
+        min-height: 180px;
+    }
+
+    .play-video-info span {
+        margin-right: 8px;
+    }
+
+    .play-video-info img {
+        width: 16px;
+    }
+
+    .publisher img {
+        width: 30px;
+        height: 30px;
+    }
+}
